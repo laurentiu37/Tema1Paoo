@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/gallery.dir/src/main.cpp.o CMakeFiles/gallery.dir/src/Photo.cpp.o -o /home/vboxuser/Downloads/Tema1PAOO/gallery 

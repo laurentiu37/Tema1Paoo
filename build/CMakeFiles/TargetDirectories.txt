@@ -1,0 +1,3 @@
+/home/vboxuser/Downloads/Tema1PAOO/build/CMakeFiles/galeriefoto.dir
+/home/vboxuser/Downloads/Tema1PAOO/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/Downloads/Tema1PAOO/build/CMakeFiles/rebuild_cache.dir
